@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf7f0;
+  --color-cream-dark: #f0eadc;
+  --color-ink: #112236;
+  --color-cobalt: #1b4d89;
+  --color-amber: #d98a2b;
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --animate-marquee: marquee 28s linear infinite;
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
